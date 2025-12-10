@@ -1,0 +1,10 @@
+git init
+git config --global user.name "Thanu-99"
+git config --global user.email "2400030536@kluniversity.in"
+git add .
+git commit -m "commited"
+git branch -M main
+git remote add origin <https://github.com/Thanu-99/gitCommands.git>
+git push -u origin main
+git checkout
+git log
